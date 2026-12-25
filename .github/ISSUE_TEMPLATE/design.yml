@@ -1,0 +1,32 @@
+name: Design · 讨论架构或方案决策
+description: 用于需要比较备选方案并作出取舍的技术或规则决策
+type: Design
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 需要决定的问题
+      description: 简明陈述本次需要拍板的核心问题与决策背景。
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: 关键约束与前提条件
+      description: 列出已确认的平台限制、安全边界、兼容性或成本约束。
+    validations:
+      required: false
+  - type: textarea
+    id: options
+    attributes:
+      label: 备选方案与取舍对比
+      description: 对比各候选方案的优点、缺点和主要风险。
+    validations:
+      required: false
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 影响范围与最终结论
+      description: 验收关闭前补齐最终决定、理由和受影响的仓库或模块。
+    validations:
+      required: false

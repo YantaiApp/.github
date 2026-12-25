@@ -1,0 +1,32 @@
+name: Feature · 提出新功能或用户需求
+description: 用于规划和交付新的业务或工具能力
+type: Feature
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景与需求背景
+      description: 说明谁在什么场景下需要什么能力，以及当前存在的问题。
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 预期行为与边界条件
+      description: 描述核心行为规则、关键约束和异常情况下的处理方式。
+    validations:
+      required: false
+  - type: textarea
+    id: non_goals
+    attributes:
+      label: 明确不做的范围
+      description: 列出本次交付不包含的内容，避免范围膨胀。
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 正常与异常场景验收条件
+      description: 开工前补齐正常路径和异常路径的可验证标准。
+    validations:
+      required: false

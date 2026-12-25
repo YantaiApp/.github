@@ -1,0 +1,32 @@
+name: Spike · 限时调研或实验
+description: 用于通过有明确投入上限的调研或实验回答未知问题
+type: Spike
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 要回答的核心问题
+      description: 写明本次调研或实验需要验证的具体结论。
+    validations:
+      required: true
+  - type: textarea
+    id: budget
+    attributes:
+      label: 投入上限（时间或资源）
+      description: 明确本次调研允许投入的最大时间或资源上限。
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: 调研或实验方式
+      description: 简述验证步骤、对比样本或测试环境。
+    validations:
+      required: false
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: 实验结论、证据与局限
+      description: 验收关闭前补齐客观结论、可核验证据及尚未覆盖的局限。
+    validations:
+      required: false

@@ -1,0 +1,32 @@
+name: Task · 交付工程、文档或维护任务
+description: 用于承担可独立验收的工程、文档或维护工作
+type: Task
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 交付目标
+      description: 用自然简洁的中文说明本次要完成的独立交付结果。
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 范围与不做项
+      description: 明确包含的工作范围以及本次不处理的事项。
+    validations:
+      required: false
+  - type: textarea
+    id: milestone_deps
+    attributes:
+      label: 关联里程碑与前置依赖
+      description: 填写目标里程碑；存在阻塞依赖时请同时在右侧建立原生 Dependencies 关系。
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 可验证的验收条件
+      description: 开工前必须补齐具体、可核验的完成标准。
+    validations:
+      required: false

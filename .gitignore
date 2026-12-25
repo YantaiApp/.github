@@ -1,0 +1,4 @@
+# BEGIN yantai-gov managed
+/staging/*
+!/staging/README.md
+# END yantai-gov managed
