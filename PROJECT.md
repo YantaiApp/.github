@@ -12,4 +12,4 @@
 
 - Issue 表单文件保持无数字编号命名（`task.yml`、`bug.yml`、`feature.yml`、`design.yml`、`spike.yml` 与 `config.yml`），且 `type` 字段必须严格对应组织启用的五类原生 Issue Type。
 - 提交变更前应核对全部 YAML 与 JSON 语法合法、Markdown 相对链接有效、换行符为 LF，且无残留的旧组织名称或未脱敏凭据。
-- 本仓受管基线（`AGENTS.md`、`CLAUDE.md`、`GEMINI.md` 及 `.github/gov/`）将在治理仓 M1 生成器完成后由 `yantai-gov-writer[bot]` 统一校验与同步。
+- 本仓受管基线（`AGENTS.md`、`CLAUDE.md`、`GEMINI.md` 及 `.github/gov/`）将在治理仓 M1 生成器完成后由 `yantai-writer[bot]` 统一校验与同步。
