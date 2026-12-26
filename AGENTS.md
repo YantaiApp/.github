@@ -19,6 +19,8 @@
   1. **报告、总结、汇总与方案对比**：默认**仅输出在屏幕**；仅在获得用户**显式同意**后才可落盘至合规位置（单 Issue 过程材料进 `staging/issue-<N>/notes/`），且**落盘前必须先设计并确认规范的文件骨架**；
   2. **确需落盘的极短命临时文件**（大体积日志、一次性调试脚本等）：先写入**系统临时目录**（Linux/macOS 为 `/tmp/`，Windows 为 `%TEMP%`），写前同样先设计清晰命名骨架（如 `/tmp/yantai-github-<issue>/`）；
   3. **规范预先授权的运行状态文件**：仅限实施 Sub-Agent 滚动更新的 `staging/issue-<N>/notes/checkpoint.md`（关键节点或跨机切换前同步推送分支并在 `YantaiApp/gov` 关联 Issue 留简短进展评论兜底）与审查提交器所需的 `staging/issue-<N>/review/pr-<M>.json`。除此以外，严禁未经用户显式同意擅自在仓库内新建任何报告、汇总或草稿文件。
+- **禁止引用仓外本地知识文件**：代码、文档、配置与 AI 任务严禁引用仓库目录之外的本地参考资料、业务输入文档、外部源码或宿主机个人文件；确需参考此类仓外资料时，须先建议用户脱敏并确认无凭据或版权风险后拷入本仓 `docs/references/`。仅 3 类基础设施运行路径豁免（非知识引用）：工作区外层凭据目录 `../.config/`（仅签名脚本按相对路径读取，AI 严禁读取或拷入仓库）、外层 Git Worktree 目录 `../.worktrees/`、系统临时目录（`/tmp/` 或 `%TEMP%`）中的极短命临时文件。
+- **延伸文档冲突前置校验**：编写或修订 `PROJECT.md`、社区文档等延伸文档前，必须主动核对是否与 `AGENTS.md` 冲突或前后不一致，发现冲突须先修正后再写入；若评估确需调整 `AGENTS.md`，严禁在本仓直接修改，须先完成评估后回 `YantaiApp/gov` 建单修订，再经受控同步更新。
 
 ## 3. 工程实践五原则（参考 Andrej Karpathy）
 
@@ -52,7 +54,7 @@
 | 治理入口与桥接 | `AGENTS.md`、`CLAUDE.md`、`GEMINI.md` | **整文件受管（只读）**，严禁本仓或 AI 修改 |
 | 组织默认 Issue/PR 模板与社区健康文件 | 本仓 `.github/ISSUE_TEMPLATE/`、`.github/PULL_REQUEST_TEMPLATE.md` 及根目录社区文档 | 供全组织公开仓库原生继承 |
 | 局部受管配置 | `.claude/settings.json`（仅 `attribution`）、`.gitignore`（`/.config/`、`/.worktrees/`、`/staging/*`、`!/staging/README.md`）、`.gitattributes`（受管 `eol=lf` 区块） | **局部受管**，区块/受管字段外自由维护 |
-| 组织级权威治理源文档 | `YantaiApp/gov` 的 `docs/` 目录（本地 `../gov.git/docs/`） | 治理类 Issue 的唯一入口与规范权威源 |
+| 组织级权威治理源文档 | `YantaiApp/gov` 的 `docs/` 目录 | 治理类 Issue 的唯一入口与规范权威源 |
 | 本地独立审查签名提交器与凭据 | `YantaiApp/gov` 的 `scripts/submit-review.ts`；私钥位于外层 `../.config/review/verifier.pkcs8.pem` | `0600`，不入仓且排除云同步，严禁读取 |
 
 ### 5.2 统一编号体系（严格不补 0）
