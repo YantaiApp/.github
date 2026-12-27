@@ -27,6 +27,7 @@ body:
     id: conclusion
     attributes:
       label: 实验结论、证据与局限
-      description: 验收关闭前补齐客观结论、可核验证据及尚未覆盖的局限。
+      description: 验收关闭前补齐客观结论、可核验证据及尚未覆盖的局限。验收条件须逐条独占一行并顶格写成 `- [ ] AC-1 …` 的形式，编号从 1 起严格不补前导零（`AC-01`、`AC-0` 都不合法），不要放进代码围栏。
+      placeholder: "- [ ] AC-1 在此填写第一条验收条件"
     validations:
       required: false
