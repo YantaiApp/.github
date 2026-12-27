@@ -30,11 +30,12 @@ body:
       description: 验收关闭前补齐客观结论、可核验证据及尚未覆盖的局限。
     validations:
       required: false
-  - type: markdown
+  - type: textarea
+    id: acceptance_criteria
     attributes:
+      label: 验收条件（AC）
+      description: 逐条列出具体、可核验的验收条件；编号严格不补前导零，按 `AC-1`、`AC-2` 依次递增，`AC-01` 与 `AC-0` 都不合法。请把预填的占位行改成真实条件。
       value: |
-        ## 验收条件（AC）占位
-
         - [ ] AC-1 在此填写第一条验收条件
-
-        请把上面的占位行改成真实条件，并按 `AC-1`、`AC-2` 依次递增；编号严格不补前导零，`AC-01` 与 `AC-0` 都不合法。每条验收条件必须具体、可核验。
+    validations:
+      required: false
