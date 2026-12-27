@@ -51,7 +51,7 @@
 | 内容 | 路径 / 来源 | 权限与维护边界 |
 | --- | --- | --- |
 | 本仓职责与维护约定 | [PROJECT.md](PROJECT.md) | **自由维护**，治理同步永不覆盖 |
-| 治理入口与桥接 | `AGENTS.md`、`CLAUDE.md`、`GEMINI.md` | **整文件受管（只读）**，严禁本仓或 AI 修改 |
+| 治理入口与桥接 | `AGENTS.md`、`CLAUDE.md`、`GEMINI.md` | **受控变更**，须先在 `YantaiApp/gov` 建单修订，再经本仓正式 PR、独立审查与管理员审批合入；其余情况严禁修改 |
 | 组织默认 Issue/PR 模板与社区健康文件 | 本仓 `.github/ISSUE_TEMPLATE/`、`.github/PULL_REQUEST_TEMPLATE.md` 及根目录社区文档 | 供全组织公开仓库原生继承 |
 | 局部受管配置 | `.claude/settings.json`（仅 `attribution`）、`.gitignore`（`/.config/`、`/.worktrees/`、`/staging/*`、`!/staging/README.md`）、`.gitattributes`（受管 `eol=lf` 区块） | **局部受管**，区块/受管字段外自由维护 |
 | 组织级权威治理源文档 | `YantaiApp/gov` 的 `docs/` 目录 | 治理类 Issue 的唯一入口与规范权威源 |
